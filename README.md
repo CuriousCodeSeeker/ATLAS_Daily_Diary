@@ -1,13 +1,12 @@
 # Industrial Training Daily Diary (TRCS-102)
 
-**Name:** YOUR NAME  
-**Roll No.:** YOUR ROLL NO  
-**Branch / Semester:** YOUR BRANCH / SEM  
-**Institute:** YOUR COLLEGE  
-**Industry / Organisation:** ORGANISATION NAME  
-**Industry Mentor:** MENTOR NAME  
-**Institute Mentor:** FACULTY NAME  
-**Training Period:** DD/MM/2026 to DD/MM/2026 (6 weeks)  
+**Name:** Warjot Kaur  
+**Roll No.:** 2435215  
+**Branch / Semester:** CSE / 5TH  
+**Institute:** Guru Nanak Dev Engineering College, Ludhiana  
+**Industry / Organisation:** Alert Enterprise  
+**Industry Mentor:** Amarjot Kaur  
+**Training Period:** 22/06/2026 to 31/07/2026 (6 weeks)  
 **GitHub:** [curiouscodeseeker](https://github.com/curiouscodeseeker)
 
 ## Project: ATLAS - Unknown Unknowns Discovery Engine
